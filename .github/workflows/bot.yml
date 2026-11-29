@@ -15,7 +15,7 @@ jobs:
         with:
           python-version: "3.11"
       - run: pip install requests
-      - run: python levels.py
+      - run: python gann2.py
         env:
           TWELVE_API_KEY: ${{ secrets.TWELVE_API_KEY }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
